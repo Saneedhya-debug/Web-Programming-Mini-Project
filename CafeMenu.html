@@ -1,0 +1,647 @@
+//Cafe Menu Mini Project Web Programming
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Brew and Bite Cafe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1> Brew and Bite Cafe</h1>
+        <p>Fresh Coffee . Tasty Food . Happy Moments</p>
+    </header>
+
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <hr>
+
+
+    <section class="welcome">
+
+        <h2>Welcome to Brew & Bite</h2>
+
+        <p>
+            Welcome to Brew & Bite Cafe, your perfect place to enjoy
+            freshly prepared coffee, delicious snacks and tasty desserts.
+        </p>
+
+
+        <img src="Cafe.jpg.png"
+             width="500"
+             height="300"
+             alt="Brew and Bite Cafe">
+
+
+        <h3>Our Specialities</h3>
+
+        <ul>
+            <li>Freshly Brewed Coffee</li>
+            <li>Cheesy Sandwiches</li>
+            <li>Chocolate Desserts</li>
+            <li>Freshly Baked Cakes</li>
+        </ul>
+
+    </section>
+
+
+    <hr>
+
+
+    <section class="special">
+
+        <h2> Today's Special </h2>
+
+        <p id="specialItem">
+            Click the button to see Today's Special!
+        </p>
+
+        <button onclick="showSpecial()">
+            Show Today's Special
+        </button>
+
+    </section>
+
+
+    <hr>
+
+
+    <footer>
+
+        <p>@2026 Brew and Bite Cafe</p>
+
+        <p>Web Programming Mini Project</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+<!--Menu-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Cafe Menu - Brew and Bite</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <header>
+
+        <h1> Brew and Bite Cafe</h1>
+
+        <p>Our Menu</p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="menu.html">Menu</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+
+    <hr>
+
+
+    <h2>Our Cafe Menu</h2>
+
+
+    <!-- COFFEE -->
+
+    <h3> Coffee</h3>
+
+
+    <table>
+
+        <tr>
+
+            <th>Item</th>
+
+            <th>Description</th>
+
+            <th>Price</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Cappuccino</td>
+
+            <td>Coffee with steamed milk and foam</td>
+
+            <td>₹160</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Cold Coffee</td>
+
+            <td>Chilled coffee with ice cream</td>
+
+            <td>₹180</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Espresso</td>
+
+            <td>Strong and rich coffee</td>
+
+            <td>₹120</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Cafe Latte</td>
+
+            <td>Smooth coffee with creamy milk</td>
+
+            <td>₹170</td>
+
+        </tr>
+
+    </table>
+
+
+    <br>
+
+
+    <!-- SNACKS -->
+
+    <h3> Snacks</h3>
+
+
+    <table>
+
+        <tr>
+
+            <th>Item</th>
+
+            <th>Description</th>
+
+            <th>Price</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Veg Sandwich</td>
+
+            <td>Fresh vegetables with cheese</td>
+
+            <td>₹140</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Cheese Burger</td>
+
+            <td>Cheesy burger with fresh vegetables</td>
+
+            <td>₹180</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>French Fries</td>
+
+            <td>Crispy golden fries</td>
+
+            <td>₹120</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Garlic Bread</td>
+
+            <td>Toasted bread with garlic butter</td>
+
+            <td>₹130</td>
+
+        </tr>
+
+    </table>
+
+
+    <hr>
+
+
+    <!-- DESSERTS -->
+
+    <h3> Desserts </h3>
+
+
+    <table>
+
+        <tr>
+
+            <th>Item</th>
+
+            <th>Description</th>
+
+            <th>Price</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Chocolate Cake</td>
+
+            <td>Soft chocolate cake</td>
+
+            <td> ₹150 </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Brownie</td>
+
+            <td>Warm chocolate brownie</td>
+
+            <td> ₹130 </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Ice Cream</td>
+
+            <td>Two scoops of your choice</td>
+
+            <td>₹100</td>
+
+        </tr>
+
+    </table>
+
+
+    <hr>
+
+
+    <footer>
+
+        <p>@2026 Brew & Bite Cafe</p>
+
+        <p>Web Programming Mini Project</p>
+
+    </footer>
+
+
+</body>
+
+</html>
+
+<!--About Us-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>About Us - Brew and Bite</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <header>
+
+        <h1>Brew and Bite Cafe</h1>
+
+        <p>About Us</p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="menu.html">Menu</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+
+    <hr>
+
+
+    <h2>About Brew and Bite</h2>
+
+
+    <p>
+
+        Brew and Bite is a small and friendly cafe where people can enjoy
+        good food, fresh coffee and quality time with friends and family.
+
+    </p>
+
+
+    <h3>Our Mission</h3>
+
+
+    <p>
+
+        Our mission is to provide delicious food and beverages at
+        affordable prices while maintaining good quality and service.
+
+    </p>
+
+
+    <h3>Why Choose Us?</h3>
+
+
+    <ol>
+
+        <li>Fresh ingredients</li>
+
+        <li>Affordable prices</li>
+
+        <li>Friendly service</li>
+
+        <li>Comfortable environment</li>
+
+        <li>Freshly prepared food</li>
+
+    </ol>
+
+
+    <h3>Our Timings</h3>
+
+
+    <table>
+
+        <tr>
+
+            <th>Day</th>
+
+            <th>Opening Time</th>
+
+            <th>Closing Time</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Monday - Friday</td>
+
+            <td>9:00 AM</td>
+
+            <td>10:00 PM</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>Saturday - Sunday</td>
+
+            <td>10:00 AM</td>
+
+            <td>11:00 PM</td>
+
+        </tr>
+
+    </table>
+
+
+    <hr>
+
+
+    <footer>
+
+        <p>@2026 Brew and Bite Cafe</p>
+
+        <p>Web Programming Mini Project</p>
+
+    </footer>
+
+
+</body>
+
+</html>
+
+<!--CONTACT US-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Contact - Brew and Bite</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <header>
+
+        <h1>Brew and Bite Cafe</h1>
+
+        <p>Contact Us</p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="menu.html">Menu</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+
+    <hr>
+
+
+    <h2>Contact Us</h2>
+
+
+    <p>
+        <b>Address:</b> Vidyalankar Road, Mumbai
+    </p>
+
+
+    <p>
+        <b>Phone:</b> 9876543210
+    </p>
+
+
+    <p>
+        <b>Email:</b> brewandbite@gmail.com
+    </p>
+
+
+    <h3>Give Us Your Feedback</h3>
+
+
+    <form onsubmit="submitForm(event)">
+
+
+        <b>Name:</b>
+
+        <br>
+
+        <input type="text"
+               id="name"
+               name="name"
+               size="30">
+
+        <br><br>
+
+
+        <b>Email:</b>
+
+        <br>
+
+        <input type="text"
+               id="email"
+               name="email"
+               size="30">
+
+        <br><br>
+
+
+        <b>Mobile Number:</b>
+
+        <br>
+
+        <input type="text"
+               id="mobile"
+               name="mobile"
+               size="30">
+
+        <br><br>
+
+
+        <b>Favourite Item:</b>
+
+        <br>
+
+        <select id="item" name="item">
+
+            <option>Cappuccino</option>
+
+            <option>Cold Coffee</option>
+
+            <option>Veg Sandwich</option>
+
+            <option>Cheese Burger</option>
+
+            <option>French Fries</option>
+
+            <option>Chocolate Cake</option>
+
+            <option>Brownie</option>
+
+            <option>Ice Cream</option>
+
+        </select>
+
+
+        <br><br>
+
+
+        <b>Message:</b>
+
+        <br>
+
+
+        <textarea id="message"
+                  name="message"
+                  rows="5"
+                  cols="35"></textarea>
+
+
+        <br><br>
+
+
+        <input type="submit" value="Submit">
+
+        <input type="reset" value="Reset">
+
+
+    </form>
+
+
+    <hr>
+
+
+    <footer>
+
+        <p>@2026 Brew and Bite Cafe</p>
+
+        <p>Web Programming Mini Project</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
+

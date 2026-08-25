@@ -1,0 +1,272 @@
+body {
+
+    font-family: Arial;
+
+    background-color: #fff8f0;
+
+    margin: 20px;
+
+    color: #333333;
+
+}
+
+
+/* Header */
+
+header {
+
+    background-color: #6b3e26;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+
+header h1 {
+
+    font-size: 35px;
+
+}
+
+
+header p {
+
+    font-size: 18px;
+
+}
+
+
+/* Navigation */
+
+nav {
+
+    background-color: #333333;
+
+    text-align: center;
+
+    padding: 15px;
+
+}
+
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 20px;
+
+    font-size: 18px;
+
+}
+
+
+nav a:hover {
+
+    color: yellow;
+
+}
+
+
+/* Headings */
+
+h2 {
+
+    color: #6b3e26;
+
+    text-align: center;
+
+}
+
+
+h3 {
+
+    color: #8b4513;
+
+}
+
+
+/* Paragraph */
+
+p {
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+}
+
+/* Tables */
+
+table {
+
+    width: 80%;
+
+    margin: auto;
+
+    background-color: white;
+
+    border-collapse: collapse;
+
+}
+
+
+th {
+
+    background-color: #6b3e26;
+
+    color: white;
+
+    padding: 12px;
+
+}
+
+
+td {
+
+    text-align: center;
+
+    padding: 10px;
+
+    border: 1px solid #999999;
+
+}
+
+/* Today's Special */
+
+.special {
+
+    text-align: center;
+
+    background-color: #ffe4c4;
+
+    padding: 25px;
+
+    margin: 20px;
+
+    border: 2px solid #6b3e26;
+
+}
+
+
+.special p {
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+}
+
+
+/* Button */
+
+button {
+
+    background-color: #6b3e26;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+button:hover {
+
+    background-color: #8b4513;
+
+}
+
+
+/* Form */
+
+form {
+
+    background-color: white;
+
+    padding: 20px;
+
+    width: 400px;
+
+    margin: auto;
+
+    border: 2px solid #6b3e26;
+
+}
+
+
+input,
+select,
+textarea {
+
+    padding: 8px;
+
+    margin-top: 5px;
+
+}
+
+
+input[type="submit"] {
+
+    background-color: #6b3e26;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+
+}
+
+
+input[type="submit"]:hover {
+
+    background-color: #8b4513;
+
+}
+
+
+input[type="reset"] {
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+
+}
+
+
+/* Footer */
+
+footer {
+
+    background-color: #333333;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 30px;
+
+}
+
+
+footer p {
+
+    font-size: 14px;
+
+}
